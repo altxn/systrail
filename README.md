@@ -55,7 +55,7 @@ You’ll need Node.js 20 or newer. Open PowerShell on Windows or Terminal on mac
 
 Before you connect an agent, [see what the installer writes](docs/DETAILS.md#what-install-writes). It backs up existing settings before adding hooks.
 
-**Registry install (after the first npm release).** Install the CLI, then connect it to your agents.
+**Registry install.** Install the CLI, then connect it to your agents.
 
 ```sh
 npm install -g systrail
@@ -97,7 +97,7 @@ Run `systrail install` again if you add another agent. Claude Code and Antigravi
 
 ### Installing via your agent
 
-- **Your agent** can check `node --version` (20 or newer) and `npm --version`, then run `npm install -g .` from the source folder or `npm install -g systrail` after the registry release. Next it can run `systrail install` for all detected agents, or `systrail install --agent codex` for Codex alone.
+- **Your agent** can check `node --version` (20 or newer) and `npm --version`, then run `npm install -g .` from the source folder or `npm install -g systrail`. Next it can run `systrail install` for all detected agents, or `systrail install --agent codex` for Codex alone.
 - **You** restart the agent. In Codex, review and approve the Systrail hooks under **Settings → Hooks** in the app or `/hooks` in the CLI. Start a fresh session, send a prompt, then run `systrail dashboard` to check that the session appears.
 
 ## One receipt
@@ -209,7 +209,7 @@ Then remove the command. Your saved receipts stay in `~/.systrail/sessions/`.
 npm uninstall -g systrail
 ```
 
-**Switching from source to npm?** After the registry release, follow the uninstall steps above, install the registry package, run `systrail install` and restart the agent. Both installs use the same command name. If different Node installations left multiple copies, `where.exe systrail` on Windows or `which -a systrail` on macOS/Linux shows which directories are on your PATH.
+**Switching from source to npm?** Follow the uninstall steps above, install the registry package, run `systrail install` and restart the agent. Both installs use the same command name. If different Node installations left multiple copies, `where.exe systrail` on Windows or `which -a systrail` on macOS/Linux shows which directories are on your PATH.
 
 </details>
 
