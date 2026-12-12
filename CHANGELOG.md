@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Update the npm package README to show that Systrail is available from the registry. The CLI and runtime are unchanged.
+
 ## 0.1.0
 
 - Get a local receipt for changes `git diff` misses, including local Git settings and hooks in the project.
