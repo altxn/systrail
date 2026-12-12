@@ -1,0 +1,4 @@
+{"version":"1","pip_version":"24.3.1","installed":[
+ {"metadata":{"name":"Requests","version":"2.32.3"},"installer":"pip","requested":true},
+ {"metadata":{"name":"mytool","version":"0.4.0"},"direct_url":{"url":"file:///C:/src/mytool","dir_info":{"editable":true}},"installer":"pip","requested":true}
+]}

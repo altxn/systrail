@@ -1,0 +1,14 @@
+{
+  "name": "systrail",
+  "owner": {
+    "name": "altxn"
+  },
+  "description": "See changes git diff misses. Get a local receipt for project Git settings, hooks and changes elsewhere on your machine during a coding session.",
+  "plugins": [
+    {
+      "name": "systrail",
+      "source": "./",
+      "description": "See changes git diff misses. Get a local receipt for project Git settings, hooks and changes elsewhere on your machine during a coding session."
+    }
+  ]
+}

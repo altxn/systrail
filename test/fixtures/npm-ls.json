@@ -1,0 +1,8 @@
+{
+  "name": "lib",
+  "dependencies": {
+    "corepack": { "version": "0.29.4", "overridden": false },
+    "npm": { "version": "10.9.2", "overridden": false },
+    "@anthropic-ai/claude-code": { "version": "2.1.0", "overridden": false }
+  }
+}

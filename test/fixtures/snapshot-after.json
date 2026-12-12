@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-10T11:00:00.000Z",
+  "platform": { "os": "win32", "release": "10.0.26100" },
+  "collectors": {
+    "npm": { "ok": true, "data": { "npm": "10.9.2", "typescript": "5.7.2", "serve": "14.2.4" } },
+    "pip": { "ok": true, "data": { "C:\\Python313\\python.exe": { "pip": "24.3.1", "requests": "2.32.3" } } },
+    "winget": { "ok": false, "error": "winget not found or export failed" },
+    "path": { "ok": true, "data": { "user": ["C:\\Users\\example\\AppData\\Roaming\\npm", "C:\\Users\\example\\.local\\bin"], "machine": ["%SystemRoot%\\system32"] } }
+  }
+}

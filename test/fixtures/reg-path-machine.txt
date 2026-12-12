@@ -1,0 +1,4 @@
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment
+    Path    REG_EXPAND_SZ    %SystemRoot%\system32;%SystemRoot%;C:\Program Files\Git\cmd;C:\Program Files\nodejs\
+

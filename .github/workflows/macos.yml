@@ -1,0 +1,33 @@
+name: macos
+
+# Mac minutes cost several times more than Linux or Windows, so this runs on demand
+# (push to the "macos" branch) instead of on every push.
+on:
+  workflow_dispatch:
+  push:
+    branches: [macos]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      # Real snapshots on a real Mac, plus a round trip with harmless changes.
+      - run: node scripts/mac-smoke.mjs
+      # The guard and the installer, through the real command line.
+      - name: install and guard
+        run: |
+          export SYSTRAIL_HOME="$RUNNER_TEMP/systrail-home"
+          mkdir -p ~/.claude
+          node bin/systrail.js install --agent claude
+          cat ~/.claude/settings.json
+          echo '{"session_id":"x","tool_name":"Bash","tool_input":{"command":"brew install wget"}}' | node bin/systrail.js hook guard
+          echo '{"session_id":"x","tool_name":"Write","tool_input":{"file_path":"'"$HOME"'/.zshrc"}}' | node bin/systrail.js hook guard

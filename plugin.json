@@ -1,0 +1,10 @@
+{
+  "name": "systrail",
+  "version": "0.1.0",
+  "description": "See changes git diff misses. Get a local receipt for project Git settings, hooks and changes elsewhere on your machine during a coding session.",
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/codex-hooks.json"
+    }
+  }
+}

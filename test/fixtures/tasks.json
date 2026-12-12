@@ -1,0 +1,1 @@
+[{"TaskPath":"\\","TaskName":"OneDrive Standalone Update Task","Run":"%localappdata%\\Microsoft\\OneDrive\\OneDriveStandaloneUpdater.exe /reporting"},{"TaskPath":"\\Microsoft\\Windows\\Defrag\\","TaskName":"ScheduledDefrag","Run":"%windir%\\system32\\defrag.exe -c -h -o -$"}]

@@ -1,0 +1,24 @@
+{
+  "name": "systrail",
+  "version": "0.1.0",
+  "description": "See changes git diff misses. Get a local receipt for project Git settings, hooks and changes elsewhere on your machine during a coding session.",
+  "license": "MIT",
+  "author": {
+    "name": "altxn"
+  },
+  "homepage": "https://github.com/altxn/systrail",
+  "repository": "https://github.com/altxn/systrail",
+  "keywords": [
+    "ai",
+    "agent",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "windows",
+    "macos",
+    "linux",
+    "audit",
+    "receipt",
+    "hooks"
+  ]
+}

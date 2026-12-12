@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-10T10:00:00.000Z",
+  "platform": { "os": "win32", "release": "10.0.26100" },
+  "collectors": {
+    "npm": { "ok": true, "data": { "npm": "10.9.2", "typescript": "5.6.0" } },
+    "pip": { "ok": true, "data": { "C:\\Python313\\python.exe": { "pip": "24.3.1" } } },
+    "winget": { "ok": true, "data": { "Git.Git": "2.47.1" } },
+    "path": { "ok": true, "data": { "user": ["C:\\Users\\example\\AppData\\Roaming\\npm"], "machine": ["%SystemRoot%\\system32"] } }
+  }
+}

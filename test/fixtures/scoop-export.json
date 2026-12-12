@@ -1,0 +1,1 @@
+{"buckets":[{"Name":"main","Source":"https://github.com/ScoopInstaller/Main","Updated":"2026-12-01T10:00:00","Manifests":1400}],"apps":[{"Name":"7zip","Version":"24.09","Source":"main","Updated":"2026-11-02T09:00:00","Info":""},{"Name":"ripgrep","Version":"14.1.1","Source":"main","Updated":"2026-11-02T09:00:00","Info":""}]}
